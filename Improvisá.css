@@ -1,0 +1,190 @@
+﻿body {
+    background-color:#FAF7F0;
+    color: #79291D;
+    font-family: Arial, 'Sans Serif Collection'
+    text-align: center;
+}
+
+h1 {
+    color: #79291D;
+    font-size: 48px;
+}
+
+header {
+    /*barra de navegación*/
+    background-color: #796E54;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+}
+
+.logo {
+    /*logo*/
+    color: #79291D;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav {
+    /*menú*/
+    display:flex
+        gap: 30px;
+}
+
+.portada {
+    padding: 90px 20px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.etiqueta {
+    color: #796E54;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.portada h1 {
+    color: #79291D;
+    font-size: 65px;
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.descripcion {
+    color: #79291D;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 0 auto 35px;
+}
+
+.buscador {
+    background-color: #FAF7F0;
+    padding: 10px;
+    border-radius: 12px;
+    display: flex;
+    gap:10px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.buscador input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 15px;
+}
+
+.buscador button {
+    background-color: #79291D;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 22px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.buscador button:hover {
+    background-color: #796E54;
+}
+
+.aclaracion {
+    color: #796E54;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 30px;
+}
+
+.categorias {
+    padding: 50px 40px;
+    text-align: center;
+}
+
+.categorias h2 {
+    color: #796E54;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.categorias-contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.categoria {
+    background-color: white;
+    width: 150px;
+    padding: 25px 15px;
+    border-radius: 15px;
+    transition: transform 0.2s;
+}
+
+.categoria:hover {
+    transform: translateY(-5px);
+}
+
+.categoria span {
+    font-size: 35px;
+}
+
+.categoria h3 {
+    color: #79291D;
+    font-size: 16px;
+}
+
+/*tarjetas de recetas*/
+#lista-recetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.receta {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+    border: 1px solid #eeeeee;
+    transition: transform 0.2s ease;
+}
+
+.receta:hover {
+    transform: translateY(-5px);
+}
+
+.receta h3 {
+    color: #796E54;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.receta p {
+    color: #555555;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.receta img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.cocinar {
+    width: 90px;
+    flex-shrink: 0;
+}
+
+.cocinar img {
+    width: 100%;
+    height: auto;
+    object-fit:contain;
+}
