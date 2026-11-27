@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+
+<html lang="es" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="Improvisá.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Improvisá.</div>
+        <div class="cocinar">
+            <img src="./imagenes/cocinar.png">
+        </div>
+</header>
+
+    <main>
+        <h2>Vos ponés los ingredientes, nosotros improvisamos.</h2>
+
+        <section class="portada">
+            <p class="etiqueta">Cociná con lo que tenés en casa</p>
+            <h2>¿Qué ingredientes tenés?</h2>
+            <p class="descripcion">Descubrí recetas fáciles para utilizar los ingredientes que ya tenés.</p>
+                <div class="buscador">
+                    <input type="text" id="buscador-ingredientes" placeholder="Ej.: huevos, tomate, harina...">
+                    <button type="button" id="btn-buscar" class="btn-buscar">
+                        Encontrar recetas
+                    </button>
+                </div>
+        </section>
+        <section class="categorias">
+            <h2>¿Qué queres cocinar?</h2>
+            <div class="categorias-contenedor">
+                <div class="categoria" data-categoria="Desayuno🧇">
+                    <h3>Desayuno🧇</h3>
+                </div>
+                <div class="categoria" data-categoria="Almuerzo">
+                    <h3>Almuerzo🍝</h3>
+                </div>
+                <div class="categoria" data-categoria="Postre">
+                    <h3>Postre🍫</h3>
+                </div>
+                <div class="categoria" data-categoria="Merienda">
+                    <h3>Merienda🍪</h3>
+                </div>
+                <div class="categoria" data-categoria="Cena">
+                    <h3>Cena🍕</h3>
+                </div>
+            </div>
+        </section>
+        <section class="resultados">
+            <h2>Recetas para improvisar</h2>
+            <div id="lista-recetas">
+                <p>Navegá entre las recetas disponibles que podés preparar.</p>
+            </div>
+        </section>
+
+
+    </main>
+
+        <script src="./Improvisá.JavaScript" defer></script>
+
+</body>
+</html>
